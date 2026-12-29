@@ -75,33 +75,7 @@ That's a surprise! There are 8 more levels, and you only discover each one when 
 
 ---
 
-## Check out some screenshots of Rootman The Dev
-> The screenshots are in Portuguese, but keep in mind that the game can also be played in English and Spanish, so all the text will appear in the language you choose or the one detected by the game itself.
-
-> Level 1 → Windowsland
-![Level 1 → Windowsland](/assets/img/gamedev/rootman-the-dev/rootman-01.png) 
-
-> Pause screen in Windowsland
-![Pause screen in Windowsland](/assets/img/gamedev/rootman-the-dev/rootman-02.png) 
-
-> When you lose all 3 lives in Windowsland
-![When you lose all 3 lives in Windowsland](/assets/img/gamedev/rootman-the-dev/rootman-03.png) 
-
-> When you move on from Windowsland to Ubuntuland
-![When you move on from Windowsland to Ubuntuland](/assets/img/gamedev/rootman-the-dev/rootman-04.png) 
-
-> Unlocked levels menu
-![](/assets/img/gamedev/rootman-the-dev/rootman-05.png)
-
-> Level 2 → Ubuntuland
-![Unlocked levels menu](/assets/img/gamedev/rootman-the-dev/rootman-06.png)
-
-> Pause screen in Ubuntuland (it uses GNOME, but each level has its own specific desktop environment or window manager)
-![Pause screen in Ubuntuland (it uses GNOME, but each level has its own specific desktop environment or window manager)](/assets/img/gamedev/rootman-the-dev/rootman-07.png)
-
-> When you lose all 3 lives in Ubuntuland
-![When you lose all 3 lives in Ubuntuland](/assets/img/gamedev/rootman-the-dev/rootman-08.png)
-
-> SPOILER, this is a part of Gentooland, but it's definitely not one of the first levels! :)
-![SPOILER, this is a part of Gentooland, but it's definitely not one of the first levels! :)](/assets/img/gamedev/rootman-the-dev/rootman-09.png)
+## Official pages:
+### <https://terminalroot.com.br/rootman>
+### <https://en.terminalroot.com.br/rootman>
 
